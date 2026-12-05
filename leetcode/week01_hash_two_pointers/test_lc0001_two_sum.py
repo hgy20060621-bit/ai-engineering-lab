@@ -15,12 +15,12 @@ from __future__ import annotations
 def two_sum(nums: list[int], target: int) -> list[int]:
     # TODO: 关掉 AI 自动补全，自己手写一遍（提示：用 dict 记录「数值 -> 下标」
     hashmap = {}
-    for j in range(len(nums)):
-        complement = target - nums[j]
-        if complement in hashmap:
-            return [hashmap[complement], j]
-        hashmap[nums[j]] = j    
-    raise ValueError("No solution")
+    for i in range(len(nums)):
+        complete = target - nums[i]
+        if complete in hashmap:
+            return [hashmap[complete], i]
+        hashmap[nums[i]] = i
+    raise ValueError('there is not suitable number')
 
 
 # ---------------- 以下为本地自动测试用例 ----------------

@@ -13,7 +13,16 @@ from __future__ import annotations
 
 def group_anagrams(strs: list[str]) -> list[list[str]]:
     # TODO: 关掉 AI 自动补全，自己手写一遍（提示：collections.defaultdict(list)）
-    raise NotImplementedError("请独立实现 group_anagrams")
+    final_dict : dict[str, list[str]] = {}
+
+    for word in strs:
+        key = "".join(sorted(word))
+        if key not in final_dict:
+            final_dict[key] = [word]
+        else:
+            final_dict[key].append(word)
+
+    return list(final_dict.values()) 
 
 
 # ---------------- 以下为本地自动测试用例 ----------------

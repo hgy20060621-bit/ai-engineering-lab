@@ -3,7 +3,7 @@
 要求：关闭 AI 代码补全独立手写 → 本地 `uv run pytest` 全绿 → 隔天脱稿默写一次 → 打勾。
 
 ## Week 1（12.05 – 12.11）：哈希与双指针
-- [ ] `LC 1` 两数之和 (`week01_hash_two_pointers/test_lc0001_two_sum.py`)
+- [x] `LC 1` 两数之和 (`week01_hash_two_pointers/test_lc0001_two_sum.py`)
 - [ ] `LC 49` 字母异位词分组 (`week01_hash_two_pointers/test_lc0049_group_anagrams.py`)
 - [ ] `LC 128` 最长连续序列 (`week01_hash_two_pointers/test_lc0128_longest_consecutive.py`)
 - [ ] `LC 283` 移动零 (`week01_hash_two_pointers/test_lc0283_move_zeroes.py`)
