@@ -13,7 +13,6 @@ from __future__ import annotations
 
 
 def two_sum(nums: list[int], target: int) -> list[int]:
-    # TODO: 关掉 AI 自动补全，自己手写一遍（提示：用 dict 记录「数值 -> 下标」
     hashmap = {}
     for i in range(len(nums)):
         complete = target - nums[i]

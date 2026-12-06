@@ -1,4 +1,4 @@
-"""验证 FastAPI 与 pytest 测试环境已就绪。"""
+"""Smoke tests for FastAPI application health."""
 
 from __future__ import annotations
 

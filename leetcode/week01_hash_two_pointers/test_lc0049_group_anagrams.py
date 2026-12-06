@@ -12,7 +12,6 @@ from __future__ import annotations
 
 
 def group_anagrams(strs: list[str]) -> list[list[str]]:
-    # TODO: 关掉 AI 自动补全，自己手写一遍（提示：collections.defaultdict(list)）
     final_dict : dict[str,list[str]] = {}
 
     for word in strs:

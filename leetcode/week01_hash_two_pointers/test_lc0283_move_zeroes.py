@@ -12,7 +12,7 @@ from __future__ import annotations
 
 
 def move_zeroes(nums: list[int]) -> None:
-    # TODO: 关掉 AI 自动补全，自己手写一遍（提示：快慢双指针，slow 指向下一个非零应放的位置）
+    # TODO: Implement in-place two-pointer solution
     raise NotImplementedError("请独立实现 move_zeroes")
 
 
