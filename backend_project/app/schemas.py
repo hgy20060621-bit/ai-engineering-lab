@@ -18,9 +18,10 @@ Week 1 任务 2：数据校验与 Structured Output 模型（Pydantic v2）
 
 from __future__ import annotations
 
+from typing import Literal
+
 from pydantic import BaseModel, Field
 
-from typing import Literal
 
 class AnalyzeRequest(BaseModel):
     text: str = Field(min_length=1, max_length=2000)

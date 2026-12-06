@@ -13,7 +13,22 @@ from __future__ import annotations
 
 def longest_consecutive(nums: list[int]) -> int:
     # TODO: 关掉 AI 自动补全，自己手写一遍（提示：先转 set，只从序列起点 x-1 不在 set 时往后数）
-    raise NotImplementedError("请独立实现 longest_consecutive")
+    max_length = 0
+    set_form = set(nums)
+
+    for num in set_form:
+
+        if num+1 in set_form:
+            continue
+            
+        current_length = 1
+        curr = num
+        while curr-1 in set_form:
+            current_length += 1
+            curr = curr - 1
+        max_length = max(max_length, current_length)
+
+    return max_length
 
 
 # ---------------- 以下为本地自动测试用例 ----------------
