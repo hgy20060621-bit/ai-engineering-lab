@@ -12,20 +12,21 @@ from __future__ import annotations
 
 
 def longest_consecutive(nums: list[int]) -> int:
-    max_length = 0
     set_form = set(nums)
+    max_length = 0
 
     for num in set_form:
-
+        
         if num+1 in set_form:
             continue
-            
-        current_length = 1
+        
         curr = num
+        curr_length = 1
         while curr-1 in set_form:
-            current_length += 1
-            curr = curr - 1
-        max_length = max(max_length, current_length)
+            curr_length += 1
+            curr -= 1
+
+        max_length = max(max_length,curr_length)
 
     return max_length
 

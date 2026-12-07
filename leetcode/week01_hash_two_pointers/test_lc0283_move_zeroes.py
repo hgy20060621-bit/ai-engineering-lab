@@ -12,8 +12,14 @@ from __future__ import annotations
 
 
 def move_zeroes(nums: list[int]) -> None:
-    # TODO: Implement in-place two-pointer solution
-    raise NotImplementedError("请独立实现 move_zeroes")
+    
+    left_point = 0
+
+    for right_point in range(len(nums)):
+
+        if nums[right_point] != 0:
+            nums[left_point],nums[right_point] = nums[right_point],nums[left_point]
+            left_point += 1
 
 
 # ---------------- 以下为本地自动测试用例 ----------------

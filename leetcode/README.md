@@ -5,7 +5,7 @@ Verified locally with `uv run pytest`.
 ## Week 1: Hashing & Two Pointers
 - [x] `LC 1` Two Sum (`week01_hash_two_pointers/test_lc0001_two_sum.py`)
 - [x] `LC 49` Group Anagrams (`week01_hash_two_pointers/test_lc0049_group_anagrams.py`)
-- [ ] `LC 128` Longest Consecutive Sequence (`week01_hash_two_pointers/test_lc0128_longest_consecutive.py`)
+- [x] `LC 128` Longest Consecutive Sequence (`week01_hash_two_pointers/test_lc0128_longest_consecutive.py`)
 - [ ] `LC 283` Move Zeroes (`week01_hash_two_pointers/test_lc0283_move_zeroes.py`)
 
 ## Planned Topics
